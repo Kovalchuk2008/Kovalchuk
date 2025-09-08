@@ -65,6 +65,5 @@ int main() // клент
     a.SetSymbol('T');
     a.Print();
     char c = a.GetSymbol();
-
     cout << c;
 }
